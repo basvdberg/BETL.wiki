@@ -1,3 +1,8 @@
+---
+layout: post
+title: Blogging Like a Hacker
+---
+
 # BETL for Azure architecture
 
 <img src="https://github.com/basvdberg/BETL2/blob/main/image/components.png" usemap="#image-map">
