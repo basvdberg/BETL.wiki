@@ -1,5 +1,11 @@
 # BETL for Azure architecture
 
+<style>
+.responsive {
+  width: 100%;
+  height: auto;
+}
+</style>
 
 <p style="position: relative;">
   <img src="https://github.com/basvdberg/BETL2/blob/main/image/components.png">
