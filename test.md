@@ -1,16 +1,12 @@
----
-layout: post
-title: Blogging Like a Hacker
----
-
 # BETL for Azure architecture
 
-<img src="https://github.com/basvdberg/BETL2/blob/main/image/components.png" usemap="#image-map">
- 
-<map name="image-map">
-      <area href="http://TargetURL.com" coords="9,12,279,78" shape="rect">
-</map>
 
+<p style="position: relative;">
+  <img src="https://github.com/basvdberg/BETL2/blob/main/image/components.png">
+  <a style="position: absolute; top: 10%; left: 10%; width: 30%; height: 15%" href="www.c2h.nl">AAP</a>
+</p>
+
+ 
 blue boxes contain a declarative description of what needs to be done. green boxes contain an imperative description of how it needs to be done. 
 
 By seperating <b>what needs to be done</b> and <b>how it is done</b> we obtain a separation of concerns. You can easily change the **how** without affecting the **what** or vice versa. 
