@@ -1,3 +1,3 @@
 # Contents
 
-BETL for Azure architecture
+BETL architecture
