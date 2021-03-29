@@ -1,3 +1,3 @@
 # Contents
 
-BETL architecture
+Please use this Wiki to get started with BETL. Feel free to ask questions. 
