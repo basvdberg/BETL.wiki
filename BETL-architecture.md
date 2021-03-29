@@ -1,4 +1,4 @@
-# BETL for Azure architecture
+# BETL architecture
 
 ![BETL Components](https://github.com/basvdberg/BETL-Core/blob/main/image/betl_overview.png)
 
