@@ -1,3 +1,1 @@
-# Contents
-
-Please use this Wiki to get started with BETL. Feel free to ask questions ( b.vdberg@c2h.nl ). 
+Go to the betl website directly using this link https://www.c2h.nl/betl
